@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.count-up {
+  /* You can add custom animation for counting numbers here if needed */
+  transition: all 0.5s ease-out;
+}
+.PhoneInputInput {
+  flex: 1;
+  min-width: 0;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  padding-left: 0.75rem; 
+}
+
+.PhoneInputCountry {
+  margin-right: 0.5rem;
+}
+
+@media (max-width: 1023px) {
+ 
+  img[alt="Global Career Advisors Logo"] {
+    height: 2.75rem; 
+  }
+}
