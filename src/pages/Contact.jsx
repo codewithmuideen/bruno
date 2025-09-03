@@ -172,7 +172,7 @@ const Contact = () => {
                 className="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300"
               />
               <label htmlFor="termsAgreed" className="ml-3 block text-sm text-gray-900">
-                I agree to receive marketing emails and text messages from CustomsRemodeling. Msg & Data rates may apply.
+                I agree to receive marketing emails and text messages from BrunoCustomsRemodeling. Msg & Data rates may apply.
               </label>
             </div>
             {errors.termsAgreed && (

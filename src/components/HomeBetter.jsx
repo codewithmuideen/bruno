@@ -36,6 +36,7 @@ const HomeBetter = () => {
                 <input required
                   type="text"
                   id="first"
+                  name="first"
                   className="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500 text-gray-800"
                 />
               </div>
@@ -49,6 +50,7 @@ const HomeBetter = () => {
                 <input required
                   type="text"
                   id="last"
+                  name="last"
                   className="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500 text-gray-800"
                 />
               </div>
@@ -64,6 +66,7 @@ const HomeBetter = () => {
                 <input required
                   type="email"
                   id="email"
+                  name="email"
                   className="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500 text-gray-800"
                 />
               </div>
@@ -79,6 +82,7 @@ const HomeBetter = () => {
                 <input required
                   type="tel"
                   id="phone"
+                  name="phone"
                   className="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500 text-gray-800"
                 />
               </div>
@@ -93,6 +97,7 @@ const HomeBetter = () => {
                 </label>
                 <textarea required
                   id="message"
+                  name="message"
                   rows="6"
                   className="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500 text-gray-800 resize-none"
                 ></textarea>
@@ -105,7 +110,7 @@ const HomeBetter = () => {
       <input
         type="checkbox"
         id="terms1"
-        name="terms1"
+        name="terms"
         required
         className="mt-1 h-5 w-5 text-orange-600 border-orange-500 rounded focus:ring-orange-500 accent-orange-500"
       />
@@ -127,13 +132,13 @@ const HomeBetter = () => {
       <input
         type="checkbox"
         id="terms2"
-        name="terms2"
+        name="terms"
         className="mt-1 h-5 w-5 text-orange-600 border-orange-500 rounded focus:ring-orange-500 accent-orange-500"
       />
       <label htmlFor="terms2" className="flex-1">
         I agree to receive marketing text messages once a week regarding sales
         and other promotional events at the phone number provided above to 
-        BrunoCustomRemodelingLLC. Message & data rates may apply. Reply STOP to no
+        BrunoCustomsRemodelingLLC. Message & data rates may apply. Reply STOP to no
         longer receive messages at any time. Text HELP for help or Reply at
         +1 (219) 545-1385
       </label>
@@ -143,13 +148,13 @@ const HomeBetter = () => {
       <input
         type="checkbox"
         id="terms3"
-        name="terms3"
+        name="terms"
         className="mt-1 h-5 w-5 text-orange-600 border-orange-500 rounded focus:ring-orange-500 accent-orange-500"
       />
       <label htmlFor="terms3" className="flex-1">
         I agree to receive customer support text messages as needed for the
         orders that I have placed at the phone number provided above to
-        BrunoCustomRemodelingLLC. Message & data rates may apply. Reply STOP to no
+        BrunoCustomsRemodelingLLC. Message & data rates may apply. Reply STOP to no
         longer receive messages at any time. Text HELP for help or Help at
          +1 (219) 545-1385
       </label>

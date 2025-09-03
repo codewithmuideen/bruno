@@ -90,7 +90,7 @@ const Testimonial = () => {
     {
       stars: 5,
       quote:
-        "Customremodelling transformed my interior beautifully, with precision, professionalism, and exceptional attention to detail. Highly recommended!",
+        "BrunoCustomsremodelling transformed my interior beautifully, with precision, professionalism, and exceptional attention to detail. Highly recommended!",
       author: "Michele Harmond",
       title: "Happy client",
     },
@@ -104,7 +104,7 @@ const Testimonial = () => {
     {
       stars: 4,
       quote:
-        "Professional, reliable, and incredibly skilled. Customremodelling handled our kitchen renovation with expertise, making the process smooth and enjoyable.",
+        "Professional, reliable, and incredibly skilled. BrunoCustomsremodelling handled our kitchen renovation with expertise, making the process smooth and enjoyable.",
       author: "Sarah Johnson",
       title: "Satisfied Customer",
     },
